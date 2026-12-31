@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "scope": "Direct bundled runtime notices and upstream notice references; not an exact transitive binary SBOM or a complete license audit.",
+  "files": [
+    {
+      "file": "exact-MIT.txt",
+      "bytes": 1084,
+      "sha256": "ecbfb42f60386eb6166c66341e576e6ab2845b18cfaa04adb5dfd73e02f2d5a8",
+      "source": ".exact-sdk/LICENSE",
+      "sourceRevision": "8cb38d3565e1385ec27d0770a689baaf05d3e2e6"
+    },
+    {
+      "file": "exact-NOTICE.txt",
+      "bytes": 2715,
+      "sha256": "004b005b266bf94898fb8aa5404d356433fc736969618111ce8dd0a3d012a5e5",
+      "source": ".exact-sdk/NOTICE",
+      "sourceRevision": "8cb38d3565e1385ec27d0770a689baaf05d3e2e6"
+    },
+    {
+      "file": "fridom-supervisor-Go-NOTICE.txt",
+      "bytes": 1585,
+      "sha256": "84cb6ca5e03764992895cf89317e6a1dcfcf7f69f25f71e2ec59e6fff5fc868e",
+      "source": "easy_supervisor/NOTICE",
+      "sourceRevision": null
+    },
+    {
+      "file": "bun-1.4.5-LICENSE.md",
+      "bytes": 14778,
+      "sha256": "362fe32c954ec829240bd7429c53d705eef08c6bfa45ffc2d02005f857cba4dd",
+      "source": "https://raw.githubusercontent.com/oven-sh/bun/bun-v1.4.5/LICENSE.md",
+      "sourceRevision": null
+    },
+    {
+      "file": "age-1.3.2-LICENSE.txt",
+      "bytes": 1516,
+      "sha256": "c5d65279d02955c0fc2294ae417c3add650d228f4f5c82bd6d531fc26c89cd96",
+      "source": "https://raw.githubusercontent.com/FiloSottile/age/v1.3.2/LICENSE",
+      "sourceRevision": null
+    },
+    {
+      "file": "hermes-d412d3bd8512-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "source": "https://raw.githubusercontent.com/facebook/hermes/d412d3bd8512/LICENSE",
+      "sourceRevision": null
+    },
+    {
+      "file": "llama.cpp-v1.2.0-LICENSE.txt",
+      "bytes": 1078,
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "source": "https://github.com/ggml-org/llama.cpp/blob/7b923e60af99239b876f33c192b736623ab573cf/LICENSE",
+      "sourceRevision": "7b923e60af99239b876f33c192b736623ab573cf"
+    },
+    {
+      "file": "Qwen3-Apache-2.0-LICENSE.txt",
+      "bytes": 11544,
+      "sha256": "5de36594c10839788a8c589443a8ef9d8b8d17c65a1b5807206ae037fc36c6bd",
+      "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/raw/23749fefcc72300e3a2ad315e1317431b06b590a/LICENSE",
+      "sourceRevision": "23749fefcc72300e3a2ad315e1317431b06b590a"
+    }
+  ]
+}

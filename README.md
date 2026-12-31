@@ -1,5 +1,7 @@
 # Fridom Deploy
 
+> **Fridom Deploy has a new home:** [bij7n/fridom-deploy](https://github.com/bij7n/fridom-deploy). Find the latest downloads, screenshots and getting-started guide there.
+
 A macOS workspace for preparing, deploying and operating apps on your own VPS.
 Choose your app folders, review the detected apps and settings, connect a server,
 prepare an isolated build, then confirm the exact release.

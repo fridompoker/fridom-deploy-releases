@@ -1,5 +1,7 @@
 # Getting started with Fridom Deploy
 
+> The current illustrated guide is at [bij7n/fridom-deploy](https://github.com/bij7n/fridom-deploy/blob/main/docs/getting-started.md).
+
 Fridom Deploy prepares your app on your Mac and deploys it to your own VPS.
 Choose **Help → Fridom Deploy Help** for an offline guide inside the app.
 

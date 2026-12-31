@@ -16,7 +16,8 @@ Read the [installation guide](docs/testing.md), then follow
 [your first deployment](docs/getting-started.md). The app also contains an offline
 guide under **Help → Fridom Deploy Help**.
 
-This release is for Apple Silicon Macs running macOS 14 or later. Local
+This Apple Silicon build declares macOS 14 as its minimum. Native UI checks ran
+on macOS 27.2.1; macOS 14 compatibility remains unverified. Local
 preparation requires Apple's Command Line Tools/Python, Rosetta, at least
 **16 GiB RAM** and **50 GiB available storage** on each relevant volume.
 Internet access is required for initial runtimes, optional model downloads and

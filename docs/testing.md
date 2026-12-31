@@ -1,8 +1,11 @@
 # Installing Fridom Deploy v1.0.0
 
-Use an Apple Silicon Mac running macOS 14 or later. Fridom Deploy prepares an app
-on your Mac before transferring the reviewed release to your own VPS. Start
-with a small app you can redeploy and a fresh supported server.
+Use an Apple Silicon Mac. The build declares macOS 14 as its minimum; native UI
+checks ran on macOS 27.2.1, and macOS 14 compatibility remains unverified. See the
+[release notes](releases/v1.0.0.md) for the upstream availability warning.
+Fridom Deploy prepares an app on your Mac before transferring the reviewed
+release to your own VPS. Start with a small app you can redeploy and a fresh
+supported server.
 
 ## Requirements
 
